@@ -1,0 +1,33 @@
+# CMake build directories
+/build/
+/out/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/Makefile
+/compile_commands.json
+
+# GoogleTest and other dependencies fetched by CMake
+/_deps/
+
+# VS Code settings
+.vscode/
+.cache/
+
+# Mac system files
+.DS_Store
+
+# Executables and binaries
+*.exe
+*.out
+*.app
+*.log
+
+# Test result files
+Testing/
+CTestTestfile.cmake
+
+# Backup files
+*~
+*.swp
+*.bak
