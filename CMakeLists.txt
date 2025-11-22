@@ -6,7 +6,6 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 # Add your library (assuming sources are in src/)
 add_library(json_parser_lib
     src/json.cpp
-    src/json_parser.cpp
 )
 
 target_include_directories(json_parser_lib PUBLIC ${CMAKE_SOURCE_DIR}/src)
